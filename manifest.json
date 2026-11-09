@@ -1,7 +1,7 @@
 {
   "manifest_version": 2,
   "name": "SkipAniaCheck",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "WIXOSS公式サイトの年齢確認ページを自動的にスキップします",
   "permissions": [
     "https://www.takaratomy.co.jp/products/wixoss/*"
@@ -9,12 +9,12 @@
   "content_scripts": [
     {
       "matches": [
-        "https://www.takaratomy.co.jp/products/wixoss/age_check/*"
+        "https://www.takaratomy.co.jp/products/wixoss/*"
       ],
       "js": [
         "content.js"
       ],
-      "run_at": "document_end"
+      "run_at": "document_start"
     }
   ],
   "browser_specific_settings": {
